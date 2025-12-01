@@ -1,0 +1,270 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<!-- HERO SECTION -->
+ <div class="content-box text-center  my-4 px-3 py-5 text-white shadow-lg"
+      style="box-shadow: 0 4px 15px rgba(59, 130, 246, 0.5); background-image: url(https://wallpaper.forfun.com/fetch/d1/d197f3d63e273b6f5c105412b799eae6.jpeg); background-repeat: no-repeat; background-size: cover; min-width:90wh; max-width: 55wh; margin: auto; ">
+    <h2 >Welcome to MyCalc</h2>
+    <p>This is your calculator tools hub with a clean blue theme and smooth layout.</p>
+  </div>
+<section class="text-white py-5" 
+         style="background: linear-gradient(rgba(79,70,229,.9), rgba(79,70,229,.95)), 
+                url('https://images.unsplash.com/photo-1509228628319-2d0b3d1e7c8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;">
+  <div class="container text-center py-5">
+    <h1 class="display-3 fw-bold">Math Tools for Everyone</h1>
+    <p class="lead col-lg-8 mx-auto">
+      Simple, fast, and beautiful calculators built with Django.
+    </p>
+    <a href="/calculator/" class="btn btn-light btn-lg mt-3 px-5 rounded-pill shadow">
+      Get Started
+    </a>
+  </div>
+</section>
+
+<!-- TOOL CARDS -->
+<div class="container py-5">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-5 justify-content-center">
+
+    <!-- Calculator -->
+    <div class="col">
+      <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden position-relative pt-5">
+        <div class="position-absolute top-0 start-50 translate-middle-x">
+          <div class="bg-white p-3 rounded-circle shadow-lg">
+            <img src="https://img.icons8.com/fluency/64/calculator--v1.png" alt="Calculator" width="48">
+          </div>
+        </div>
+        <div class="card-body text-center pt-5">
+          <h5 class="card-title fw-bold text-dark">Simple Calculator</h5>
+          <p class="card-text text-muted small">Add, subtract, multiply, divide instantly.</p>
+          <a href="{% url 'calculator' %}" class="btn btn-primary mt-3 px-4 rounded-pill shadow-sm">Open</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Even/Odd -->
+    <div class="col">
+      <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden position-relative pt-5">
+        <div class="position-absolute top-0 start-50 translate-middle-x">
+          <div class="bg-white p-3 rounded-circle shadow-lg">
+            <img src="https://img.icons8.com/fluency/64/toggle-on.png" alt="Even/Odd" width="48">
+          </div>
+        </div>
+        <div class="card-body text-center pt-5">
+          <h5 class="card-title fw-bold text-dark">Even or Odd</h5>
+          <p class="card-text text-muted small">Check parity in one click.</p>
+          <a href="{% url 'even_odd' %}" class="btn btn-primary mt-3 px-4 rounded-pill shadow-sm">Check Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Factorial -->
+    <div class="col">
+      <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden position-relative pt-5">
+        <div class="position-absolute top-0 start-50 translate-middle-x">
+          <div class="bg-white p-3 rounded-circle shadow-lg">
+            <img src="https://www.mathdoubts.com/cimgs/factorial/image.png" alt="Factorial" width="48">
+          </div>
+        </div>
+        <div class="card-body text-center pt-5">
+          <h5 class="card-title fw-bold text-dark">Factorial Calculator</h5>
+          <p class="card-text text-muted small">Compute n! for any positive integer.</p>
+          <a href="{% url 'factorial' %}" class="btn btn-primary mt-3 px-4 rounded-pill shadow-sm">Calculate</a>
+        </div>
+      </div>
+    </div>
+
+ <!-- Fibonacci Series -->
+    <div class="col">
+      <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden position-relative pt-5">
+        <div class="position-absolute top-0 start-50 translate-middle-x">
+          <div class="bg-white p-3 rounded-circle shadow-lg">
+            <img src="https://png.pngtree.com/png-vector/20241227/ourlarge/pngtree-d-an-artistic-rendering-of-the-fibonacci-sequence-with-spirals-found-png-image_14908352.png" alt="Fibonacci" width="48">
+          </div>
+        </div>
+        <div class="card-body text-center pt-5">
+          <h5 class="card-title fw-bold text-dark">Fibonacci Calculator</h5>
+          <p class="card-text text-muted small">Compute Fibonacci for any positive integer.</p>
+          <a href="{% url 'fibonacci' %}" class="btn btn-primary mt-3 px-4 rounded-pill shadow-sm">Calculate</a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col">
+      <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden position-relative pt-5">
+        <div class="position-absolute top-0 start-50 translate-middle-x">
+          <div class="bg-white p-3 rounded-circle shadow-lg">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/053/444/798/small/comprehensive-body-mass-index-bmi-meter-illustration-displaying-weight-categories-from-low-to-high-png.png" alt="BMI" width="48">
+          </div>
+        </div>
+        <div class="card-body text-center pt-5">
+          <h5 class="card-title fw-bold text-dark">BMI Calculator</h5>
+          <p class="card-text text-muted small">Calculate your Body Mass Index.</p>
+          <a href="{% url 'bmi' %}" class="btn btn-primary mt-3 px-4 rounded-pill shadow-sm">Calculate</a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col">
+     <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden position-relative pt-5">
+    <div class="position-absolute top-0 start-50 translate-middle-x">
+      <div class="bg-white p-3 rounded-circle shadow-lg">
+        <img src="https://img.icons8.com/fluency/64/star.png" alt="Prime" width="48">
+      </div>
+    </div>
+    <div class="card-body text-center pt-5">
+      <h5 class="card-title fw-bold text-dark">Prime Number Checker</h5>
+      <p class="card-text text-muted small">Check if any number is prime in one click.</p>
+      <a href="{% url 'prime' %}" class="btn btn-primary mt-3 px-4 rounded-pill shadow-sm">
+        Check Now
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden position-relative pt-5">
+    <div class="position-absolute top-0 start-50 translate-middle-x">
+      <div class="bg-white p-3 rounded-circle shadow-lg">
+        <img src="https://img.icons8.com/fluency/64/birthday-cake.png" alt="Age" width="48">
+      </div>
+    </div>
+    <div class="card-body text-center pt-5">
+      <h5 class="card-title fw-bold text-dark">Age Calculator</h5>
+      <p class="card-text text-muted small">Find your exact age in years, months, and days.</p>
+      <a href="{% url 'age' %}" class="btn btn-primary mt-3 px-4 rounded-pill shadow-sm">
+        Calculate Now
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<div class="col">
+  <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden position-relative pt-5">
+    <div class="position-absolute top-0 start-50 translate-middle-x">
+      <div class="bg-white p-3 rounded-circle shadow-lg">
+        <img src="https://img.icons8.com/fluency/64/money-bag.png" alt="Interest" width="48">
+      </div>
+    </div>
+    <div class="card-body text-center pt-5">
+      <h5 class="card-title fw-bold text-dark">Simple Interest</h5>
+      <p class="card-text text-muted small">Calculate SI = (P × R × T) / 100</p>
+      <a href="{% url 'simple_interest' %}" class="btn btn-primary mt-3 px-4 rounded-pill shadow-sm">
+        Calculate Now
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden position-relative pt-5">
+    <div class="position-absolute top-0 start-50 translate-middle-x">
+      <div class="bg-white p-3 rounded-circle shadow-lg">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAC4q68OvtnICeFLNyBv1LmHjFLJAqcIwARg&s" alt="Interest" width="48">
+      </div>
+    </div>
+    <div class="card-body text-center pt-5">
+      <h5 class="card-title fw-bold text-dark">Compound Interest Calculator</h5>
+      <p class="card-text text-muted small">Calculate SI = (P × R × T) / 100</p>
+      <a href="{% url 'compound-interest' %}" class="btn btn-primary mt-3 px-4 rounded-pill shadow-sm">
+        Calculate Now
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 border-0 shadow-lg rounded-4 text-center p-4 position-relative pt-5">
+    <div class="position-absolute top-0 start-50 translate-middle-x">
+      <div class="bg-white p-3 rounded-circle shadow-lg">
+        <img src="https://www.mozaweb.com/mozaApp/szorzotabla/szorzotabla_4k.png" alt="Table" width="48">
+      </div>
+    </div>
+    <div class="card-body pt-5">
+      <h5 class="card-title fw-bold">Table Generator</h5>
+      <p class="card-text text-muted small">Generate multiplication tables instantly</p>
+      <a href="{% url 'table' %}" class="btn btn-primary mt-2 px-4 rounded-pill shadow-sm">
+        Generate Table
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 border-0 shadow-lg rounded-4 text-center p-4 position-relative pt-5">
+    <div class="position-absolute top-0 start-50 translate-middle-x">
+      <div class="bg-white p-3 rounded-circle shadow-lg">
+        <img src="https://i.shgcdn.com/dcf14086-33ae-4303-aecc-6b2b74786da2/-/format/auto/-/preview/3000x3000/-/quality/lighter/" alt="Cube" width="48">
+      </div>
+    </div>
+    <div class="card-body pt-5">
+      <h5 class="card-title fw-bold">Cube Calculator</h5>
+      <p class="card-text text-muted small">Find n³ instantly</p>
+      <a href="{% url 'cube' %}" class="btn btn-primary mt-2 px-4 rounded-pill shadow-sm">
+        Calculate Cube
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 border-0 shadow-lg rounded-4 text-center p-4 position-relative pt-5">
+    <div class="position-absolute top-0 start-50 translate-middle-x">
+      <div class="bg-white p-3 rounded-circle shadow-lg">
+        <img src="https://img.freepik.com/premium-vector/number-2-icon-ranking-symbol-turquoise-gradient-square-star-rating-vector_797523-4169.jpg" alt="Square" width="48">
+      </div>
+    </div>
+    <div class="card-body pt-5">
+      <h5 class="card-title fw-bold">Square Calculator</h5>
+      <p class="card-text text-muted small">Find n² instantly</p>
+      <a href="{% url 'square' %}" class="btn btn-primary mt-2 px-4 rounded-pill shadow-sm">
+        Calculate Square
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 border-0 shadow-lg rounded-4 text-center p-4 position-relative pt-5">
+    <div class="position-absolute top-0 start-50 translate-middle-x">
+      <div class="bg-white p-3 rounded-circle shadow-lg">
+        <img src="data:image/png;base64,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" alt="Square" width="48">
+      </div>
+    </div>
+    <div class="card-body pt-5">
+      <h5 class="card-title fw-bold">Flames Calculator</h5>
+      <a href="{% url 'flames' %}" class="btn btn-primary mt-2 px-4 rounded-pill shadow-sm">
+        Flame Calculator
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 border-0 shadow-lg rounded-4 text-center p-4 position-relative pt-5">
+    <div class="position-absolute top-0 start-50 translate-middle-x">
+      <div class="bg-white p-3 rounded-circle shadow-lg">
+        <img src="data:image/jpeg;base64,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" alt="Square" width="48">
+      </div>
+    </div>
+    <div class="card-body pt-5">
+      <h5 class="card-title fw-bold">  Sleep Calculator</h5>
+      
+      <a href="{% url 'sleep' %}" class="btn btn-primary mt-2 px-4 rounded-pill shadow-sm">
+      Sleep Calculator
+      </a>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+{% endblock %}

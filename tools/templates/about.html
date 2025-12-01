@@ -1,0 +1,91 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}About MyCalcTools{% endblock %}
+
+{% block content %}
+<div class="container-fluid py-5" style="background-color: #f8f9fa; min-height: 100vh; margin: 1px;">
+  <div class="row justify-content-center">
+    <div class="col-12 px-0 px-md-3 px-lg-5">
+
+      <!-- Full-width Card -->
+      <div class="card border-0 rounded-4 bg-white mx-auto" style="max-width: 100%;">
+
+        <!-- Header: Soft Indigo -->
+        <div class="card-header text-white text-center py-4 rounded-top-4" style="background-color: #5a67d8;">
+          <h2 class="mb-0 fw-bold fs-3">About MyCalc</h2>
+        </div>
+
+        <div class="card-body p-4 p-lg-5">
+
+          <!-- Title -->
+          <div class="text-center mb-5">
+            <h1 class="display-5 fw-bold" style="color: #4338ca; font-size: 2.5rem;">MyCalc</h1>
+            <p class="lead fs-5" style="color: #6b7280;">A simple, fast, and secure collection of everyday calculators.</p>
+          </div>
+
+          <!-- Description -->
+          <p class="fs-6 text-muted mb-4 lh-lg">
+            MyCalc is a lightweight web application built for students, teachers, and anyone who needs quick math tools. 
+            All calculations are done on the server — <strong>no JavaScript, no tracking, no cookies</strong>.
+          </p>
+
+          <p class="fs-6 text-muted mb-4 lh-lg">
+            Whether you're checking if a number is even or odd, calculating interest, or finding the cube of a number, 
+            MyCalc gives you instant, accurate results with a clean and mobile-friendly interface.
+          </p>
+
+          <!-- Key Features -->
+          <h5 class="fw-bold mb-3" style="color: #4338ca; font-size: 1.35rem;">Why Choose MyCalc?</h5>
+          <ul class="list-unstyled text-muted mb-5 fs-6">
+            <li class="mb-3"><strong>Fast:</strong> Results appear instantly on form submit</li>
+            <li class="mb-3"><strong>Secure:</strong> No client-side scripts or data collection</li>
+            <li class="mb-3"><strong>Responsive:</strong> Works perfectly on phones, tablets, and desktops</li>
+          </ul>
+
+          <!-- Tools List -->
+          <h5 class="fw-bold mb-3" style="color: #4338ca; font-size: 1.35rem;">Available Tools</h5>
+          <div class="row g-3 mb-5">
+            <div class="col-6 col-md-4 col-lg-3">
+              <small class="d-block text-muted fs-6">Basic Calculator</small>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <small class="d-block text-muted fs-6">Percentage</small>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <small class="d-block text-muted fs-6">Simple Interest</small>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <small class="d-block text-muted fs-6">Tip Calculator</small>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <small class="d-block text-muted fs-6">Table Generator</small>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <small class="d-block text-muted fs-6">Cube Calculator</small>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <small class="d-block text-muted fs-6">Square Calculator</small>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <small class="d-block text-muted fs-6">Even/Odd Checker</small>
+            </div>
+          </div>
+
+          <!-- Tech Stack -->
+          <div class="text-center mt-5">
+            <p class="text-muted small mb-2">Built with</p>
+            <div class="d-flex justify-content-center gap-2 flex-wrap">
+              <span class="badge fs-6 px-3 py-2" style="background-color: #48bb78; color: white;">Django</span>
+              <span class="badge fs-6 px-3 py-2" style="background-color: #4299e1; color: white;">Bootstrap 5</span>
+              <span class="badge fs-6 px-3 py-2" style="background-color: #ed8936; color: white;">Python</span>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+{% block title %}FLAMES Game{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-4 p-md-5"
+     style="background: url('https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat; min-height: 100vh;">
+  <div class="row justify-content-center align-items-center" style="min-height: 100vh;">
+    <div class="col-lg-6 col-md-8 col-sm-10">
+
+      <div class="card shadow-lg border-0 rounded-4 overflow-hidden bg-white bg-opacity-95">
+        <div class="card-header text-white text-center py-4" 
+             style="background: linear-gradient(135deg, #ff5f6d, #ffc371);">
+          <h3 class="mb-0 fw-bold">FLAMES Game</h3>
+          <p class="mb-0 mt-2 small opacity-90">Friends • Love • Affection • Marriage • Enemy • Sibling</p>
+        </div>
+
+        <div class="card-body p-5">
+          <form method="post">
+            {% csrf_token %}
+            <div class="row g-4">
+              <div class="col-12 col-md-6">
+                <input type="text" name="name1" class="form-control form-control-lg rounded-3 text-center"
+                       placeholder="Your Name" value="{{ request.POST.name1|default:'' }}" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <input type="text" name="name2" class="form-control form-control-lg rounded-3 text-center"
+                       placeholder="Crush's Name" value="{{ request.POST.name2|default:'' }}" required>
+              </div>
+            </div>
+
+            <div class="d-grid mt-4">
+              <button type="submit" class="btn btn-lg rounded-3 shadow-sm text-white fw-bold"
+                      style="background: linear-gradient(135deg, #ff5f6d, #ffc371); height: 56px;">
+                Play FLAMES
+              </button>
+            </div>
+          </form>
+
+          {% if result %}
+          <div class="text-center mt-5 p-5 rounded-4 {{ result.color }} bg-opacity-10 border border-{{ result.color }} border-4">
+            <h1 class="display-1 fw-bold {{ result.color }} mb-3">
+              {{ result.letter }}
+            </h1>
+            <h2 class="display-5 fw-bold">{{ result.relation }}</h2>
+            <h4 class="mt-3 text-dark">{{ result.name1 }} ❤ {{ result.name2 }}</h4>
+            <p class="lead mt-3">{{ result.message }}</p>
+
+            <div class="mt-4">
+              <img src="https://img.icons8.com/fluency/120/{{ result.letter|lower }}-letter.png"
+                   alt="{{ result.relation }}" class="animate__animated animate__tada">
+            </div>
+
+            <button onclick="location.reload()" class="btn btn-outline-dark mt-4 px-5">
+              Play Again
+            </button>
+          </div>
+          {% endif %}
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

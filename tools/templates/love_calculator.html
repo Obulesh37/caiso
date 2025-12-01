@@ -1,0 +1,64 @@
+<!-- love/templates/love/love_calculator.html -->
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Love Percentage Calculator{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-4 p-md-5"
+     style="background: url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat; min-height: 100vh;">
+  <div class="row justify-content-center align-items-center" style="min-height: 100vh;">
+    <div class="col-lg-6 col-md-8 col-sm-10">
+
+      <div class="card shadow-lg border-0 rounded-4 overflow-hidden bg-white bg-opacity-95">
+        <div class="card-header text-white text-center py-4" style="background: linear-gradient(135deg, #ff6b6b, #ff8e8e);">
+          <h3 class="mb-0 fw-bold">Love Percentage Calculator</h3>
+        </div>
+
+        <div class="card-body p-5">
+          <form method="post">
+            {% csrf_token %}
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label class="form-label fw-semibold">First Person</label>
+                <input type="text" name="name1" class="form-control form-control-lg rounded-3"
+                       placeholder="Your name" value="{{ request.POST.name1|default:'' }}" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label fw-semibold">Second Person</label>
+                <input type="text" name="name2" class="form-control form-control-lg rounded-3"
+                       placeholder="Crush's name" value="{{ request.POST.name2|default:'' }}" required>
+              </div>
+            </div>
+
+            <div class="d-grid mt-4">
+              <button type="submit" class="btn btn-lg rounded-3 shadow-sm text-white"
+                      style="background: linear-gradient(135deg, #ff6b6b, #ff8e8e);">
+                Calculate Love
+              </button>
+            </div>
+          </form>
+
+          {% if result %}
+          <div class="text-center mt-5 p-4 bg-light rounded-4 border border-{{ result.color }} border-3">
+            <h2 class="display-1 fw-bold text-{{ result.color }}">{{ result.percentage }}%</h2>
+            <h4 class="mb-3">{{ result.name1 }} ❤ {{ result.name2 }}</h4>
+            <p class="lead fw-bold">{{ result.message }}</p>
+
+            <div class="mt-4">
+              <img src="https://img.icons8.com/fluency/120/{{ result.emoji }}.png"
+                   alt="Love" class="animate__animated animate__heartBeat infinite">
+            </div>
+
+            <button onclick="location.reload()" class="btn btn-outline-primary mt-4">
+              Try Again
+            </button>
+          </div>
+          {% endif %}
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}
